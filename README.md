@@ -25,6 +25,9 @@ How the SNES turns a single voice sample into the pink monster’s battle cry.
 **[Floor switches and healing emblems](docs/floor-markings.md)**<br>
 Floor markings that open passages, summon enemies, or restore HP.
 
+**[The eight coffin inscriptions](docs/coffins.md)**<br>
+Repeatable experience and the role of the inscriptions in different versions of the ending.
+
 ---
 
 ## Map coordinates and ROM notation

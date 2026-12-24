@@ -67,7 +67,7 @@ The emblems themselves give different clues. The left one mentions a blue elixir
 
 ## The door to the coffins
 
-The grille in room `14` opens the front right exit of room `18`, which leads to Hordkhen’s two coffins in room `19`. The message confirms that a door has opened without identifying its location.
+The grille in room `14` opens the front right exit of room `18`, which leads to [Hordkhen’s two coffins](coffins.md) in room `19`. The message confirms that a door has opened without identifying its location.
 
 ![Stepping on the grille and the message about a door](../images/floor-markings/room-14-door-switch.gif)
 
