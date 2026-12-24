@@ -20,6 +20,11 @@ An annotated overworld map, encounter conditions, and dialogue from across the i
 **[The “I love you” recording](docs/i-love-you-recording.md)**<br>
 How the SNES turns a single voice sample into the pink monster’s battle cry.
 
+## Castle secrets
+
+**[Floor switches and healing emblems](docs/floor-markings.md)**<br>
+Floor markings that open passages, summon enemies, or restore HP.
+
 ---
 
 ## Map coordinates and ROM notation
