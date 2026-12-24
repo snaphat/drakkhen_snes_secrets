@@ -14,7 +14,7 @@ Stepping on a marking has an effect in six of the fourteen rooms. Seven rooms ig
 | Hordkhen | `08` | Circle with four small shapes around it | None |
 | Hordkhen | [`14`](#the-door-to-the-coffins) | Grille | Opens the front right exit of room `18` |
 | Hordkhen | [`17`](#the-scorpion-grille) | Grille | Triggers repeated scorpion attacks |
-| Hordkhen | [`1A`](#healing-during-the-six-duels) | Star in a circle | Restores 10 HP per update until the sixth warrior appears |
+| Hordkhen | [`1A`](#the-healing-emblem-and-the-four-coffins) | Star in a circle | Restores 10 HP per update until the sixth warrior appears |
 | Haaggkhen | [`24`](#the-priest-and-the-stonehenge-clue) | Star in a circle | Restores 0–15 HP to a priest |
 | Haaggkhen | `2C` | Grille | None |
 | Naakhtkha | `3A` | Star in a circle | None |
@@ -90,17 +90,23 @@ The timer at `$7F0001` counts down once per room update, about 44 times a second
 * If all three conditions hold, the game adds a scorpion and sets the timer to a random byte. It then subtracts one, so a value of zero becomes 255.
 * If any condition fails, the timer drops from zero to 255. The next check occurs about six seconds later.
 
-## Healing during the six duels
+## The healing emblem and the four coffins
 
-The star in room `1A` restores HP until the sixth Lizardman Warrior appears. The emblem remains inactive after the fight, even on later visits.
+The star in room `1A` of Hordkhen’s castle restores HP until the sixth Lizardman Warrior appears. The first warrior appears on entry. The other five appear one at a time, each one level higher than the last. The emblem remains inactive after the fight, even on later visits.
 
-The first warrior appears on entry. The other five appear one at a time, each one level higher than the last.
+A framed message in room `0D` describes the healing spot using a landmark missing from the SNES version.
 
-In this example, the first character’s HP rises from 7 to 43.
+> AT THE CROSS OF THE FOUR COFFINS THE TOTAL ENERGY WILL BE RETURNED.
 
-![The first character's HP number rising to 43](../images/floor-markings/room-1a-rapid-healing.gif)
+In the DOS, Amiga, and FM Towns versions, four coffins surround the star. The DOS hint book calls this room “Warrior Regenerator.” Standing on the star restores 10 HP per check, up to maximum HP.
 
-**ROM** The routine at `$0D:920A` restores 10 HP per update, up to maximum HP. The game checks the emblem about 42 times per second, including the update that summons the sixth warrior. On subsequent updates the encounter counter is 7, so the routine returns before the healing check.
+| The clue in room `0D` | Healing from 7 to 43 HP in room `1A` |
+|:---:|:---:|
+| ![The message about the cross of the four coffins](../images/floor-markings/room-0d-four-coffins-clue.gif) | ![The first character's HP number rising to 43](../images/floor-markings/room-1a-rapid-healing.gif) |
+
+**ROM** The routine at `$0D:8D61` displays the clue. At `$0D:920A`, the game checks whether the character stands on tile `2E` and restores 10 HP per update, up to maximum HP. The game checks the emblem about 42 times per second, including the update that summons the sixth warrior. On subsequent updates the encounter counter is 7, so the routine returns before the healing check.
+
+The computer versions check for position marker `$12` and call the healing routine with a value of 10.
 
 ## The priest and the Stonehenge clue
 
