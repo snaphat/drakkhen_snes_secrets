@@ -17,6 +17,9 @@ The effects of fallen party members, character names, and chance on the end cred
 **[Roadside landmarks and travelers](docs/roads-and-travelers.md)**<br>
 An annotated overworld map, encounter conditions, and dialogue from across the island.
 
+**[The “I love you” recording](docs/i-love-you-recording.md)**<br>
+How the SNES turns a single voice sample into the pink monster’s battle cry.
+
 ---
 
 ## Map coordinates and ROM notation
