@@ -10,7 +10,7 @@ Each square on the 32 × 32 map is a **cell**. Coordinates identify the whole sq
 
 [![SNES overworld with traveler meeting places and landmarks. Open the map without markers.](../images/roads-and-travelers/traveler-meeting-map.png)](../images/roads-and-travelers/overworld-without-markers.png)
 
-**ROM** The grid at file offset `$008000` defines the terrain in each cell.
+**ROM** The grid at file offset `$008000` defines the terrain in each cell. All four SNES releases use the same grid.
 
 ## Traveler encounters
 
@@ -319,7 +319,7 @@ All five roads that pass through an octagon are traveler meeting places. Travele
 
 ## Gravestones and the giant dog’s head
 
-Walking straight into a [gravestone](anak-shrines.md#crosses-on-shrines-and-gravestones) can start a battle with a giant black dog’s head.
+Walking straight into a gravestone can start a battle with a giant black dog’s head.
 
 The [octagonal road](#octagonal-roads) at (14, 18) has seven gravestones, one directly in the party’s path. The lone gravestone at (12, 17) can trigger the same battle.
 
@@ -349,7 +349,7 @@ After defeating the Lizardman Champion in room `8C` of Princess Hazhulkha’s ca
 
 ## The old man at Earth’s borders
 
-Early in the game, an old man turns the party back whenever they try to leave Earth for Water to the north or Fire to the south. He warns them, “YOUR BODY CONDITION WON'T ALLOW YOU TO LEAVE THIS LAND!! IF YOU LEAVE, YOU GO OUT TO DIE.”
+Early in the game, an old man turns the party back whenever they try to leave Earth for Water to the north or Fire to the south. He warns them, "YOUR BODY CONDITION WON'T ALLOW YOU TO LEAVE THIS LAND!! IF YOU LEAVE, YOU GO OUT TO DIE."
 
 When the party reports Princess Hordkha’s abduction to her brother, Prince Hordkhen, he promises to make them strong enough to rescue her. From then on, the party can cross either border freely.
 
@@ -594,7 +594,7 @@ At [progress](#story-progress-and-dialogue) 1, 3, and 7–13, the [wandering mer
 
 In all four regions, a random encounter can bring the wandering merchant in place of a monster. The party can meet him off the road and outside the 32 meeting cells. The party can always find him at [the inn](#rumors-at-the-inn).
 
-In the wilderness, he asks, “I'M A WANDERING MERCHANT. WILL YOU BUY SOMETHING FROM ME?”
+In the wilderness, he asks, "I'M A WANDERING MERCHANT. WILL YOU BUY SOMETHING FROM ME?"
 
 Pressing **A** opens the menu for buying and selling weapons, armor, and items. Pressing **B** ends the encounter.
 

@@ -10,23 +10,23 @@
 Hidden animations triggered by controller inputs.
 
 **[The guitars and punk head in the end credits](docs/staff-roll.md)**<br>
-The effects of fallen party members, character names, and chance on the end credits.
+Variations in Osamu Tani’s end credit.
 
 ## Overworld encounters
 
 **[Roadside landmarks and travelers](docs/roads-and-travelers.md)**<br>
 An annotated overworld map, encounter conditions, and dialogue from across the island.
 
-**[The “I love you” recording](docs/i-love-you-recording.md)**<br>
-How the SNES turns a single voice sample into the pink monster’s battle cry.
+**[The "I love you" recording](docs/i-love-you-recording.md)**<br>
+The pink monster’s battle cry and the isolated SNES voice sample.
 
 ## Castle secrets
 
 **[Floor switches and healing emblems](docs/floor-markings.md)**<br>
-Floor markings that open passages, summon enemies, or restore HP.
+Hidden passages, traps, and healing on castle floors.
 
 **[The eight coffin inscriptions](docs/coffins.md)**<br>
-Repeatable experience and the role of the inscriptions in different versions of the ending.
+The prayer fragments, repeatable experience, and the requirements for the ending.
 
 ---
 
@@ -34,7 +34,7 @@ Repeatable experience and the role of the inscriptions in different versions of 
 
 Overworld coordinates list the column first, then the row.
 
-ROM references use the US release without a copier header (CRC32 `7DAE5C2A`). A dollar sign (`$`) marks a hexadecimal value. Room numbers use hexadecimal without the prefix.
+Unless otherwise noted, dialogue, timings, and ROM addresses refer to the US release without a copier header (CRC32 `7DAE5C2A`). A dollar sign (`$`) marks a hexadecimal value. Room numbers use hexadecimal without the prefix.
 
 | Notation | Meaning |
 |---|---|

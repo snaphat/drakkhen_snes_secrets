@@ -2,7 +2,7 @@
 
 # Floor switches and healing emblems
 
-The grilles and emblems on castle floors have different effects depending on the room. Some open passages, trigger attacks, or restore HP. Others have no effect at all.
+The effects of the grilles and emblems on castle floors vary from room to room. Some markings have no effect at all.
 
 ## Floor markings by castle
 
@@ -94,11 +94,11 @@ The timer at `$7F0001` counts down once per room update, about 44 times a second
 
 The star in room `1A` of Hordkhen’s castle restores HP until the sixth Lizardman Warrior appears. The first warrior appears on entry. The other five appear one at a time, each one level higher than the last. The emblem remains inactive after the fight, even on later visits.
 
-A framed message in room `0D` describes the healing spot using a landmark missing from the SNES version.
+In all four SNES releases, a framed message in room `0D` describes a landmark missing from the healing room (`1A`).
 
 > AT THE CROSS OF THE FOUR COFFINS THE TOTAL ENERGY WILL BE RETURNED.
 
-In the DOS, Amiga, and FM Towns versions, four coffins surround the star. The DOS hint book calls this room “Warrior Regenerator.” Standing on the star restores 10 HP per check, up to maximum HP.
+In the Atari ST, Amiga, DOS, and FM Towns versions, four coffins surround the star. The DOS hint book calls this room "Warrior Regenerator." Standing on the star restores 10 HP per check, up to maximum HP.
 
 | The clue in room `0D` | Healing from 7 to 43 HP in room `1A` |
 |:---:|:---:|
@@ -112,7 +112,9 @@ The computer versions check for position marker `$12` and call the healing routi
 
 Only priests recover HP on the star in room `24` of Haaggkhen’s castle. The wall inscription mentions chanting a spell at the center of Stonehenge, but standing on the star is enough.
 
-The eye icon reveals the inscription. In the example below, the second character is a priest whose HP rises from 8 to 16 and later from 20 to 35.
+The eye icon reveals the inscription. In the European English release, a text bug makes every inscription and message in Haaggkhen’s castle unreadable. The star still restores HP to priests.
+
+In the example below, the second character is a priest whose HP rises from 8 to 16 and later from 20 to 35.
 
 ![Reading the words on the wall](../images/floor-markings/room-24-stonehenge-clue.gif)
 
@@ -132,9 +134,9 @@ In this example, the first character’s HP rises from 5 to 43.
 
 ## The missing magician’s reward
 
-The emblem on the rug in front of the door in room `92` of Hazhulkhen’s castle gives no items on the SNES. The room still checks whether a magician stands on the emblem in full daylight.
+The emblem on the rug in front of the door in room `92` of Hazhulkhen’s castle gives no items in any of the four SNES releases. The room still checks whether a magician stands on the emblem in full daylight.
 
-In the DOS, Amiga, and FM Towns versions, a magician who stands on the emblem in full daylight can receive three items. The game chooses between a dagger and a weapon called “drags” for the first item, a cuirass and a greave for the second, and a greave and a pair of shoes for the third.
+In the Atari ST, Amiga, DOS, and FM Towns versions, a magician who stands on the emblem in full daylight can receive three items. The game chooses between a dagger and a weapon called "drags" for the first item, a cuirass and a greave for the second, and a greave and a pair of shoes for the third.
 
 ![The emblem on the rug in front of the door in room 92](../images/floor-markings/room-92-magician-emblem.png)
 

@@ -2,7 +2,7 @@
 
 # The full moon and warp flights
 
-Holding **X and Y** together can reveal a smile on the full moon. Holding **Select** as the party enters a Water warp can make a calico cat run across the screen during the flight.
+A smile can appear on the full moon, and a calico cat can run across the screen during a warp flight.
 
 ## The smiling full moon
 

@@ -2,9 +2,11 @@
 
 # The guitars and punk head in the end credits
 
-During Osamu Tani’s “Inside Programmer” credit, a white guitar stands on a stone pedestal on the beach. The caption reads “The Thrash Metal!!” Up to five colored guitars can appear on the sand to the right of the pedestal, and an orange punk head sometimes appears to its left.
+The beach scene in Osamu Tani’s "Inside Programmer" credit can change from one playthrough to the next.
 
 ## Extra guitars for fallen characters
+
+A white guitar stands on a stone pedestal on the beach. The caption reads "The Thrash Metal!!" Up to five colored guitars can appear on the sand to the right of the pedestal.
 
 Each party member with 0 HP when the credit appears adds one colored guitar, up to three.
 
@@ -16,7 +18,7 @@ In this example, three characters have 0 HP. The yellow, blue, and red guitars o
 
 ## The DRAKKHEN name trick
 
-If the first character is named **DRAKKHEN**, all six guitars appear regardless of how many party members are alive.
+If the first character is named **DRAKKHEN**, all six guitars appear regardless of how many party members are alive. In the Japanese release, pressing **L** on the hiragana name entry screen switches to the Latin alphabet.
 
 ![A white guitar on the pedestal and five colored guitars on the sand](../images/staff-roll/drakkhen-six-guitars.gif)
 
